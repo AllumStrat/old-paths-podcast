@@ -1,6 +1,6 @@
 {
  "created": "2026-10-18T13:42:03.969456-07:00",
- "next_plan_day": "12-23",
+ "next_plan_day": "12-24",
  "last_jump_applied": "11-24",
  "episodes": [
   {
@@ -370,7 +370,7 @@
    "transcript_path": "transcripts/ep-2026-10-22.txt",
    "notes_path": "notes/ep-2026-10-22.md",
    "guid": "6338554d-0f09-5d78-a500-8bfb39d34408",
-   "audio_deleted": false
+   "audio_deleted": true
   },
   {
    "number": 9,
@@ -419,7 +419,7 @@
    "transcript_path": "transcripts/ep-2026-10-23.txt",
    "notes_path": "notes/ep-2026-10-23.md",
    "guid": "9f81cecd-6e47-5ce8-b152-b3553d69d0bc",
-   "audio_deleted": false
+   "audio_deleted": true
   },
   {
    "number": 10,
@@ -2605,6 +2605,49 @@
    "guid": "73d309ec-2ae2-5957-9c42-9006e89dfadf",
    "audio_deleted": false,
    "devo_title": "A Brand Plucked from the Fire: Zechariah 1-5, Job 40, John 20, Revelation 19",
+   "devo_delivered": true
+  },
+  {
+   "number": 60,
+   "date": "2026-12-23",
+   "published": "Wed, 23 Dec 2026 04:45:31 -0700",
+   "plan_day": "12-23",
+   "readings": [
+    "John 20:24-31",
+    "Revelation 20",
+    "Job 41:1-11",
+    "Zechariah 6-9"
+   ],
+   "title": "The Branch and the Lowly King: Zechariah 6-9, Job 41, John 20, Revelation 20",
+   "summary": "Zechariah 6-9 was taught in four movements, with dates (visions February 519 B.C., chapter 7 December 518, chapters 9-14 undated and, following Michael Barrett, written later in Zechariah's life). The eighth vision of four chariots bookends the first (Calvin paraphrased: God's anger satisfied on Babylon); the crowns (ataroth, plural) set on Joshua the priest, with Uzziah's leprosy showing the offices were kept apart; the Branch (tsemach, Jeremiah 23:5) as the hard question, answered as 'behold the man', someone other than Joshua, with the crowns stored in the temple; the counsel of peace read with Calvin and Matthew Poole as the two offices in one man (Poole quoted: 'as Priest he makes, as King maintains, peace'). Chapter 7's Bethel delegation and the fifth-month fast (August 586) with Matthew Henry quoted ('carcase and form of the duty'; 'every fast was but a jest'), shamir (diamond-hard), chapter 8's old men and children in the streets, and 8:19's four fasts turned to feasts. Chapter 9's map (Hadrach, Tyre, Philistia) as Alexander's 332 B.C. march (Henry, Poole), then 9:9 with R. C. Sproul quoted (Alexander's steeds versus the donkey), ani (humble), 9:10; NT moves: Matthew 21:5 and John 12:15, with Justin's two-peoples reading and Calvin's 'very frivolous'; 9:11 blood of the covenant and the Last Supper cup; application, two days before Christmas: 'was it for me?' and God turning fasts into feasts. Job 41:1-11: crocodile (Ellicott) or whale (Calvin, Henry), Gregory's fishhook allegory against Calvin's 'nose of wax', Isaiah 27:1, the lesser-to-greater turn of 41:10, and 41:11 in Romans 11:35 with John Piper quoted ('squatters on his territory'). John 20:24-31: Thomas (11:16), Jesus repeating Thomas's own words, apistos/pistos, no touch recorded, 'My Lord and my God' as the summit bookending 1:1, Gregory the Great quoted (Homily 26) and Spurgeon quoted (Sermon 3541, deity from the wounds), 20:29 and the purpose statement. Revelation 20: the host's amillennial reading (Augustine, recapitulation, the strong man of Mark 3:27 with the same verb), Kevin DeYoung quoted, first resurrection as souls reigning with Christ, premillennial voices (Justin, Gill, Piper) named charitably with Justin's own admission, Gog and Magog and 'the battle' with the article (16:14, 19:19), the great white throne and the book of life. Close: Job cannot put a rope on Leviathan; Isaiah calls Leviathan the twisting serpent; in Revelation 20 the ancient serpent is seized and bound.",
+   "threads": [
+    "Zechariah 10-14 is next and finishes the book: the shepherd thread (10:2-3, 11:4-17 the thirty pieces of silver thrown to the potter, quoted in Matthew 27:9-10), 'they look on me, on him whom they have pierced' (12:10, quoted John 19:37 and Revelation 1:7, a warranted NT move), the fountain opened for sin and uncleanness (13:1), 'Strike the shepherd, and the sheep will be scattered' (13:7, quoted by Jesus in Matthew 26:31), the Lord's feet on the Mount of Olives (14:4), living waters flowing out from Jerusalem (14:8), and 'Holiness to the Lord' on the bells of horses (14:20), the crown-and-turban thread from 3:5 and 6:11 completed. Unused Zechariah 6-9: Henry 6:13 'Glory is a burden, but not too heavy for him to bear' and 'as there is a rainbow about the throne, so he is a priest upon the throne'; Calvin 6:12 'his beginning was contemptible'; Gill 6:13 gospel of peace between Jew and Gentile; Spurgeon 1495 seated priest (Hebrews 10:11); Spurgeon 191 'undivided glory'; Calvin 7:5 'nothing is more preposterous'; Henry 8:5 children's playing age; Calvin 8:23 'many fellow-disciples'; Henry 9:12 'prisoners of hope... not desperate'; Henry 9:17 'in the eye of faith how great is his beauty'; Cyril of Jerusalem 'Jesus alone of kings sat upon an unyoked foal'; Chrysostom Homily 66; Augustine City of God 18.35 on the waterless lake; Poole 9:11 against limbus patrum; Spurgeon 2839 'Prisoners of Hope'; the Gospel in Life Lent devotional (unbylined).",
+    "Job 41:12-34 is next and finishes the Leviathan poem: 'I will not keep silence concerning his limbs' (41:12), the doors of his face and rows of shields (41:14-15), sneezes flashing light and breath kindling coals (41:18-21), the sword that cannot avail (41:26), 'On earth there is not his like' (41:33), 'he is king over all the sons of pride' (41:34), leading to Job's repentance in 42. Unused Job 41:1-11: Gregory Moralia 33 on the genealogy as the fishing line and Homily 25 on the hook; Ephrem on the devil; Calvin Sermon 156 'if a men dare not waken vp a whale' and 'he calleth and allureth vs'; Henry 41:11 'the debt is in good hands' (devo); Gill 41:11; Keil and Delitzsch; Christopher Ash 'Our God deals in scars' and Leviathan on God's leash; Sproul Romans 11 'He is not repaying a debt' (devo); Boice via Tabletalk.",
+    "John 21:1-14 is next: the epilogue by the Sea of Tiberias, seven disciples fishing all night and catching nothing, the stranger on the shore, 'It is the Lord!', Peter into the sea, the charcoal fire (21:9, the same word as 18:18, Peter's denial), 153 fish and the net not torn, 'Come and have breakfast'. Unused John 20:24-31: Augustine Tractate 121 'He saw and touched the man, and acknowledged the God' and 'marks of the wounds are preserved for healing the hearts of the doubting'; Chrysostom Homily 87 'for the sake of a single soul'; Cyril on the article ('One Lord and One God'); Calvin 'by Christ Man we are conducted to Christ God' and 'faith was not wholly extinguished... though it had been choked'; Henry 'Thomas is not Judas'; Ryle 'many lame sheep in His flock'; Spurgeon 1775 'a week behind everybody else' and 'both hands'; Spurgeon 2721 'Faith Without Sight'; Sproul Ultimately 'I've never seen Him, not once'; Piper 2025 'believing is a divine miracle, not a mental calculation'; Boice 'This is the high point of the Gospel'; Carson TGC; the 20:31 pisteuete/pisteusete variant (mentioned only briefly in research).",
+    "Revelation 21 is next: a new heaven and a new earth, the sea no more, the holy city coming down as a bride (21:2, closing the harlot/bride and two-cities threads), 'Behold, the dwelling place of God is with man' (21:3), 'he will wipe away every tear', 'It is done! I am the Alpha and the Omega' (21:6, the completion verbs thread with 'It is finished' and 16:17), the second death again (21:8), the city as a cube with twelve gates and foundations, and 'I saw no temple in the city' (21:22, the temple thread from Haggai and Zechariah 4 and 6:12-15). Unused Revelation 20: Augustine City of God 20.7-9 ('the Church even now is the kingdom of Christ'; 'I myself, too, once held this opinion'; the abyss as the hearts of the wicked); Calvin Institutes 3.25.5 'too puerile'; Westminster Confession 32-33 and Larger Catechism 87-90; Spurgeon 391 premillennial and 710 'Better far to meditate upon the Atonement than to be guessing at the little horn'; Piper 'The names in this book are not saved on the basis of their deeds' and the match from the cross; Sproul 'room for various views... even as there was among the Westminster Divines'; Storms, Riddlebarger, Dennis Johnson (martyrdom as first resurrection); Henry's Commentary on Revelation is by William Tong.",
+    "Series-level: two plan days remain after today (the plan ends at day 300). The Leviathan/serpent thread: Job 41, Isaiah 27:1, Revelation 12 and 20. The temple thread: Haggai, Zechariah 4:9 and 6:12-15, John 2:19-21, no temple in Revelation 21:22. The crown-and-turban thread: Zechariah 3:5, 6:11, 14:20. The garden/breath thread (John 20:22) and charcoal fire (John 21:9). The completion verbs await Revelation 21:6. Zechariah's pierced one (12:10) and struck shepherd (13:7) come tomorrow; Christmas Eve falls on the next plan day."
+   ],
+   "authors": [
+    "C. H. Spurgeon",
+    "Gregory the Great",
+    "John Calvin",
+    "John Piper",
+    "Kevin DeYoung",
+    "Matthew Henry",
+    "Matthew Poole",
+    "R. C. Sproul"
+   ],
+   "description": "John 20:24-31, Revelation 20, Job 41:1-11, Zechariah 6-9\n\nZechariah sets a crown on a priest and sees a humble king riding to Jerusalem on a donkey, while the men of Bethel are asked whether their fasting was ever for God. God asks Job who can hook Leviathan, Thomas confesses 'My Lord and my God,' and Revelation 20 binds the ancient serpent. With Matthew Poole, Matthew Henry, R. C. Sproul, John Piper, Gregory the Great, Spurgeon, and Kevin DeYoung.\nSources quoted:\n - Matthew Poole, Annotations on the Holy Bible, Zechariah 6:13 (https://biblehub.com/commentaries/poole/zechariah/6.htm)\n - Matthew Henry, Commentary on the Whole Bible, Zechariah 7 (https://biblehub.com/commentaries/mhcw/zechariah/7.htm)\n - R. C. Sproul, Sermon 'The Triumphal Entry' (Mark 11:1-11) (https://learn.ligonier.org/sermons/the-triumphal-entry)\n - John Calvin, Commentaries on the Twelve Minor Prophets, Zechariah 9:9, Lecture 153 (https://www.ccel.org/ccel/calvin/calcom30.iii.x.xi.html)\n - John Piper, Sermon 'From God, to God, Through God' (Romans 11:33-36), 2004 (https://www.desiringgod.org/messages/from-god-to-god-through-god)\n - Gregory the Great, Homily 26 on the Gospels (https://www.crossroadsinitiative.com/media/articles/doubting-thomas-2/)\n - C. H. Spurgeon, Sermon 3541, 'A Memorable Interview' (https://ccel.org/ccel/spurgeon/sermons62.xlix.html)\n - Kevin DeYoung, 'Making Sense of the Millennium, Part 1' (https://www.thegospelcoalition.org/blogs/kevin-deyoung/making-sense-of-millennium-part-1/)",
+   "tag": "ep-2026-12-23",
+   "release_id": 494495289,
+   "mp3_url": "https://github.com/AllumStrat/old-paths-podcast/releases/download/ep-2026-12-23/old-paths-2026-12-23.mp3",
+   "bytes": 5318928,
+   "duration": 886,
+   "transcript_path": "transcripts/ep-2026-12-23.txt",
+   "notes_path": "notes/ep-2026-12-23.md",
+   "guid": "03faee62-f7e7-5d91-9c3a-5a82fbec96b8",
+   "audio_deleted": false,
+   "devo_title": "The Branch and the Lowly King: Zechariah 6-9, Job 41, John 20, Revelation 20",
    "devo_delivered": true
   }
  ]
