@@ -1,6 +1,6 @@
 {
  "created": "2026-10-18T13:42:03.969456-07:00",
- "next_plan_day": "1-3",
+ "next_plan_day": "1-4",
  "last_jump_applied": "11-24",
  "episodes": [
   {
@@ -703,7 +703,7 @@
    "transcript_path": "transcripts/ep-2026-10-30.txt",
    "notes_path": "notes/ep-2026-10-30.md",
    "guid": "4d61feca-9bd8-56ec-8e70-3946d9274979",
-   "audio_deleted": false
+   "audio_deleted": true
   },
   {
    "number": 16,
@@ -2823,6 +2823,49 @@
    "guid": "01d01d63-2fc0-5aa3-b24f-e519eec630b2",
    "audio_deleted": false,
    "devo_title": "Where Are You?: Genesis 3-4, Psalm 2, Matthew 1, Acts 1",
+   "devo_delivered": true
+  },
+  {
+   "number": 65,
+   "date": "2026-12-30",
+   "published": "Wed, 30 Dec 2026 04:42:04 -0700",
+   "plan_day": "1-3",
+   "readings": [
+    "Matthew 2:1-12",
+    "Acts 2:1-21",
+    "Psalms 3",
+    "Genesis 5-8"
+   ],
+   "title": "But God Remembered Noah: Genesis 5-8, Psalm 3, Matthew 2, Acts 2",
+   "summary": "Plan day 1-3 (Wednesday), picking up episode 64's two lines (Cain's city, Seth's line calling on the Lord, Augustine's two cities) and Genesis 2:17. Genesis 5-8 was taught as the second and third toledot sections: 5:3 the image passed through a sinful father; the eightfold 'and he died' with Matthew Henry quoted ('such a one was a strong healthful man, but he died'); the Sumerian King List contrast (eight kings reigning 241,200 years, then the flood) as kings who reigned versus fathers who died; Enoch seventh from Adam against Cain's seventh, Lamech; the hithpael 'walked' linking 5:22 to the Lord walking in 3:8; Hebrews 11:5 as the first New Testament move; Lamech naming Noah (nuach/nacham, relief from the cursed ground) and the two Lamechs. Hard question one, the sons of God in 6:1-4: Justin Martyr's angel view paraphrased, Augustine and Calvin against, R. C. Sproul quoted ('I do not believe this text necessarily teaches...'), with three reasons for the Sethite reading (context of the two lines, judgment on man in 6:3, and the saw/good/took echo of Eve in 3:6). Also: 6:6 'regretted' as nacham echoing 5:29, Ferguson and Calvin paraphrased on divine repentance; 6:8 chen as Noah's letters reversed and the first 'grace' in Scripture (Pulpit Commentary); tevah shared only with Moses' basket; the flood as creation reversed; 7:16 with Spurgeon's 1881 'Shut In or Shut Out' quoted ('Where God is, there is the majority!'); 150 days up and down with 8:1 'God remembered Noah' at the hinge, the first covenant (6:18), and the wind as ruach echoing 1:2; Noah's altar against the Atrahasis gods gathering 'like flies over the offering.' Hard question two, why the same evil-heart diagnosis (6:5, 8:21) brings first a flood and then a promise: Calvin quoted ('a daily deluge'), answered by the altar, with Ephesians 5:2's 'fragrant offering' (the Septuagint phrase of 8:21) as the second New Testament move; application: God's patience rests on a sacrifice, so walk with God like Enoch and Noah. Psalm 3: first titled psalm, Absalom's revolt after Psalm 2's raging nations, bracketed by 'no salvation' and 'salvation belongs to the Lord', Augustine paraphrased on Absalom as 'father's peace', William Gurnall quoted via Spurgeon's Treasury (sleeping on London Bridge); application: sleep as a confession of faith. Matthew 2:1-12: Herod (died 4 B.C.), magi, Psalm 2 and Numbers 24:17 (Balaam's star); what was the star, with Chrysostom quoted ('not a star at all'), Calvin (extraordinary) and Sproul (natural comet ordained by God) paraphrased; the scribes who knew Micah 5:2 and did not go, with John Piper quoted ('The inactivity on the part of chief priests is staggering'). Acts 2:1-21: Pentecost as Feast of Weeks, the breath thread (Genesis 2:7, John 20:22), Babel reversed with Calvin paraphrased, 'in the last days' with Piper quoted, all flesh, and 2:21 picking up Genesis 4:26. Close: God's ruach over the waters in Genesis 8:1 and the mighty wind of Acts 2; question: if God remembered Noah after five months of water, what have you decided he has forgotten?",
+   "threads": [
+    "Genesis 9-11 next: the Noahic covenant (9:1-17) with the bow, the image of God and capital punishment (9:6), Noah's drunkenness and the curse of Canaan (9:20-27), the Table of Nations (10), and Babel (11:1-9), which Calvin tied to Acts 2's tongues (punishment of pride turned to blessing); then the toledot of Shem down to Abram (11:10-32). Carry the 8:21 thread (heart unchanged after the flood; Piper's 1983 sermon notes Noah's fall in chapter 9 as proof) and the two-lines thread into Babel.",
+    "Unused Genesis 5-8: Henry 'grace does not run in the blood, but corruption does' (5:3) and 'the longest liver that ever was carried death in his name' (Methuselah); Calvin on 5:22 'public custom is as a violent tempest ... just as swine contract an itching from each other'; Calvin on 7:16 (ark kept 'not by human artifice, but by divine miracle'); Calvin's 'ancient figment' on 6:2; Augustine City of God 15.22 'the order of love' and 15.26 the ark's door as Christ's pierced side; Spurgeon 1881 'Noah was shut in by a hand which is not given to undo its own work!'; Spurgeon's 1865 'The Dove's Return to the Ark'; Piper 1983 on 'righteous' not meaning sinless; Ferguson's Mr. Smith illustration on 6:6; Keller 'Lord of the Storm' (2000).",
+    "Psalm 4 next: another night psalm ('In peace I will both lie down and sleep', 4:8), paired with Psalm 3's morning hymn; 'the light of your face'. Unused Psalm 3: Spurgeon's Treasury on 3:8 ('the sum and substance of Calvinistic doctrine'), Spurgeon on 'Selah' and 'a sleep of presumption', Calvin on 3:5, Henry 'He wept and prayed, wept and sung, wept and believed'.",
+    "Matthew 2:13-23 next: flight to Egypt and Hosea 11:1 ('Out of Egypt I called my son', Israel typology), the slaughter of the innocents and Jeremiah 31:15 (Rachel weeping), Archelaus, Nazareth and 'He shall be called a Nazarene'. Herod's fear from 2:3 turns murderous. Unused Matthew 2:1-12: Calvin 'woe to our insensibility' (2:2) and 'when the Lord has permitted unbelievers to sleep, he suddenly breaks their rest' (2:3); Piper on gifts as 'intensifiers of desire'; Henry on the gifts and 'Many a good question is put with an ill design'; Keller 'The Magi and Jesus' (2014).",
+    "Acts 2:22-47 next: Peter's sermon on the resurrection with Psalm 16 and Psalm 110, 'cut to the heart', 'Repent and be baptized ... for the promise is for you and for your children' (2:39, the host's Presbyterian reading of covenant children, Baptist view acknowledged), three thousand added, the devoted church (2:42-47). Unused Acts 2:1-21: Chrysostom on Pentecost as the sickle of the harvest; Spurgeon's 1881 'The Pentecostal Wind and Fire' (Pentecost and the giving of the law); Sproul 'You must be drunk to assume that so many people here are drunk' and Peter's sermon as expository (via Boice); Keller 'The Descent of the Spirit' (2012) and 'The New City' (1997, Sinai parallel).",
+    "Source note: desiringgod.org was reachable today (it returned 403 on earlier runs), so Piper sermons could be quoted directly. StudyLight returned 403; Trapp and Poole on Genesis were not available beyond Bible Hub's Poole excerpts."
+   ],
+   "authors": [
+    "C. H. Spurgeon",
+    "John Calvin",
+    "John Chrysostom",
+    "John Piper",
+    "Matthew Henry",
+    "R. C. Sproul",
+    "William Gurnall, quoted in C. H. Spurgeon"
+   ],
+   "description": "Matthew 2:1-12, Acts 2:1-21, Psalms 3, Genesis 5-8\n\nThe line of Adam, the flood, and the God who remembers. We walk through Genesis 5-8 with Matthew Henry, R. C. Sproul, Spurgeon, and Calvin on the sons of God and why an evil heart brings a flood in chapter 6 and a promise in chapter 8, then David sleeping while Absalom hunts him in Psalm 3, the magi and the scribes who never made the five-mile walk in Matthew 2, and the wind of Pentecost in Acts 2.\nSources quoted:\n - Matthew Henry, Commentary on the Whole Bible, Genesis 5 (https://www.ccel.org/ccel/henry/mhc1.Gen.vi.html)\n - R. C. Sproul, Who Are the 'Sons of God' in Genesis 6? (Tabletalk) (https://learn.ligonier.org/articles/who-are-sons-god-genesis-6)\n - C. H. Spurgeon, Shut In or Shut Out, sermon 1613 (1881) (https://ccel.org/ccel/spurgeon/sermons27.xxxix.html)\n - John Calvin, Commentary on Genesis, chapter 8 (https://ccel.org/ccel/c/calvin/calcom01/cache/calcom01.txt)\n - William Gurnall, quoted in C. H. Spurgeon, The Treasury of David, Psalm 3 (https://archive.spurgeon.org/treasury/ps003.php)\n - John Chrysostom, Homilies on Matthew, Homily 6 (https://www.newadvent.org/fathers/200106.htm)\n - John Piper, We Have Come to Worship Him (sermon, 1997) (https://www.desiringgod.org/messages/we-have-come-to-worship-him)\n - John Piper, I Will Pour Out My Spirit (sermon, 1990) (https://www.desiringgod.org/messages/i-will-pour-out-my-spirit)",
+   "tag": "ep-2026-12-30",
+   "release_id": 503845090,
+   "mp3_url": "https://github.com/AllumStrat/old-paths-podcast/releases/download/ep-2026-12-30/old-paths-2026-12-30.mp3",
+   "bytes": 5553072,
+   "duration": 925,
+   "transcript_path": "transcripts/ep-2026-12-30.txt",
+   "notes_path": "notes/ep-2026-12-30.md",
+   "guid": "405d8497-9e36-557b-a7dc-d4c0c15aa5b6",
+   "audio_deleted": false,
+   "devo_title": "But God Remembered Noah: Genesis 5-8, Psalm 3, Matthew 2, Acts 2",
    "devo_delivered": true
   }
  ]
