@@ -1,6 +1,6 @@
 {
  "created": "2026-10-18T13:42:03.969456-07:00",
- "next_plan_day": "1-5",
+ "next_plan_day": "1-6",
  "last_jump_applied": "11-24",
  "episodes": [
   {
@@ -799,7 +799,7 @@
    "transcript_path": "transcripts/ep-2026-11-01.txt",
    "notes_path": "notes/ep-2026-11-01.md",
    "guid": "a7abe36a-3a9a-57f3-87e6-2d6eb6bb4f46",
-   "audio_deleted": false
+   "audio_deleted": true
   },
   {
    "number": 18,
@@ -2910,6 +2910,49 @@
    "guid": "3e34de15-bab3-5df8-9e97-19dea8c38a21",
    "audio_deleted": false,
    "devo_title": "A name for ourselves",
+   "devo_delivered": true
+  },
+  {
+   "number": 67,
+   "date": "2027-01-01",
+   "published": "Fri, 01 Jan 2027 04:35:59 -0700",
+   "plan_day": "1-5",
+   "readings": [
+    "Matthew 3:1-12",
+    "Acts 3",
+    "Psalms 5",
+    "Genesis 12-14"
+   ],
+   "title": "I Will Make Your Name Great: Genesis 12-14, Psalm 5, Matthew 3, Acts 3",
+   "summary": "Plan day 1-5 (Friday, New Year's Day), picking up episode 66's Babel thread ('let us make a name for ourselves'), Terah stopping at Haran (11:31), Sarai barren (11:30), and the closing question 'Whose name are you building?'. Genesis 12-14 was taught as the opening of the toledot of Terah, with Henry's chronology (call about 1921 B.C.), Ur and Joshua 24:2, and Spurgeon's 1888 'Abram's Call; or, Half-way and All the Way' quoted ('To obey the Lord partially is to disobey him') with his note that Scripture is silent about Haran; lek-leka and Calvin on the piled-up command (paraphrase); five blessings in 12:2-3 answering the five curses of 3:14, 3:17, 4:11, 5:29, 9:25; 'I will make your name great' against Babel, with Galatians 3:8 as the first New Testament move; altars and calling on the name (4:26 thread). Hard question one, Abram's half-truth in Egypt: Augustine (City of God 16.19, 'told no lie') paraphrased against Calvin quoted ('Abram's end was right, but he erred in the way itself'), Poole and Gill agreeing with Calvin, and Pharaoh rebuking the prophet. Genesis 13: back to the altar, kabed (heavy) for rich, Matthew Henry quoted ('Poverty and travail... could not separate between Abram and Lot; but riches did'), Lot lifting up his eyes to a valley like Eden and Egypt, God telling Abram to lift up his eyes, Henry paraphrased (Lot had the better land, Abram the better title). Genesis 14: Amraphel of Shinar (Babel's plain), Abram the Hebrew, 318 men; hard question two, Melchizedek: Shem rejected (Calvin, Henry, Gill, Poole), Calvin's 'dropped from the clouds', Ferguson paraphrased (a real human king pointing to Christ), Cyprian Epistle 62 quoted on bread and wine as the Supper against Calvin paraphrased (Hebrews says not a word about bread and wine) and Poole (food for a hungry army), host sides with Calvin; Psalm 110:4 and Hebrews 7 as the second NT move with Piper paraphrased; the king of Sodom's offer and Spurgeon 1864 quoted ('It is easier to fight Chedorlaomer than to resist the King of Sodom'); application: the hardest test comes after the victory, so take your name and wealth only from God Most High, possessor of heaven and earth. Psalm 5: morning psalm after Psalm 4's evening; arak (arrange like the morning sacrifice, Spurgeon paraphrased) and tsapah (sentinel, Calvin paraphrased); George Swinnock quoted via Spurgeon's Treasury ('Meditation is the best beginning of prayer...'); hesed in 5:7; application: pray specifically and watch for the answer. Matthew 3:1-12: John as Elijah (2 Kings 1:8) closing the Malachi 4:5 thread; Calvin paraphrased (kingdom first, mercy the foundation of repentance); brood of vipers as the serpent's seed of Genesis 3:15 (Piper 1981 paraphrased); Chrysostom quoted (Homily 11: children from stones as from Sarah's 'hardened womb', Isaiah 51:1-2); Sproul paraphrased (the axe already in the wood); chaff from Psalm 1. Acts 3: ninth hour, the Beautiful Gate bronze overlaid with silver and gold (Sproul, citing Josephus), 'I have no silver and gold', servant, Holy and Righteous One, Author of life, with Sproul 2003 quoted ('the assassination of a president is nothing compared to the murder of the Prince of life Himself'); ignorance, times of refreshing, the prophet like Moses, and 3:25-26 quoting Genesis 12:3 and defining the blessing as being turned from wickedness. Close: Genesis 12:3, Matthew 3:9, and Acts 3:25-26 all concern Abraham's children and blessing; New Year's question: when you ask God to bless your year, is being turned from your wickedness the blessing you mean?",
+   "threads": [
+    "Genesis 15-17 next: 'After these things' picks up Genesis 14's refusal of Sodom's goods ('I am your shield; your reward shall be very great', 15:1, links to Psalm 5:12's shield), 15:6 'he believed the Lord, and he counted it to him as righteousness' (Romans 4, Galatians 3:6), the cutting of the covenant between the pieces and the smoking fire pot, Ur named in 15:7 (God brought him out of Ur, Calvin's argument that the call came in Ur), the four hundred years, Hagar and Ishmael and 'the God who sees' (16:13), El Shaddai, the new names Abraham and Sarah (the name thread from 11:4 and 12:2 pays off), circumcision as covenant sign (host's Presbyterian reading of sign and seal for covenant children, Baptist view acknowledged). Keep the barren-womb thread (11:30, Chrysostom on Matthew 3:9).",
+    "Unused Genesis 12-14: Calvin 12:1 'with closed eyes, to follow God as our guide' and 'those things which are not are raised from nothing' (devo used the 'exile' passage); Calvin 12:3 'we are all born accursed, here a new remedy is offered'; Calvin 12:17 'he will, for our sake, declare himself an enemy to kings'; Calvin 14:18 on king and priest together ('they who separate one office from the other, rend Christ asunder', devo); Augustine City of God 16.20 (the greater divides, the lesser chooses) and 16.22 (Melchizedek and the Christian sacrifice); Henry 12:2 'I will make thee a greater name', 13:2 'riches are a burden... thick clay', 13:13 'Filthy Sodomites dwell in a city... Abram... in tents upon the barren mountains', 13:14 'Lot had the paradise... Abram had the promise' (devo), 14:23 'A lively faith enables a man to look upon the wealth of this world with a holy contempt'; Poole 14:18 'God had his remnant scattered here and there even in the worst places and nations'; Spurgeon 1864 'to feed us upon Melchizedek's bread and wine is to make us more than a match for the King of Sodom' and 'It was no quarrel of Abram's, it was Lot's matter' (devo); Piper on Melchizedek 'He just appears and points and disappears'; Ferguson and Kruger at Ligonier 2022.",
+    "Psalm 6 next: the first of the seven penitential psalms, 'O Lord, rebuke me not in your anger', 'How long?', bones troubled, 'every night I flood my bed with tears', and the turn 'The Lord has heard my weeping' (6:8, quoted by Jesus in Matthew 7:23). Unused Psalm 5: Spurgeon Treasury 'An hour in the morning is worth two in the evening' and 'Prayer should be the key of the day and the lock of the night' (devo), 'Let holy preparation link hands with patient expectation', 'God's judgments are all numbered, but his mercies are innumerable', 5:10 'as a judge, ex officio' (devo); Calvin 5:3 'watch-tower'; Augustine 'I will stand, but I will not lie down'; Henry on 5:3 linking the lame man's gaze in Acts 3:4-5 and 'A shield, in war, guards only one side'.",
+    "Matthew 3:13-17 next: Jesus comes to John to be baptized, John's protest, 'to fulfill all righteousness', the heavens opened, the Spirit as a dove (Genesis 1:2 and Genesis 8's dove, both earlier series threads), 'This is my beloved Son' (Psalm 2:7 and Isaiah 42:1; Psalm 2 was taught in episode 64). Unused Matthew 3:1-12: Calvin 'the kingdom of heaven is nothing else than newness of life' (devo); Chrysostom Homily 11 on the axe not yet cutting ('else what hindered it'); Cyprian Epistle 62 'children of Abraham are raised from stones, that is, are gathered from the Gentiles'; Piper 1981 'Repentance, therefore, is the altering of what we rely on' (devo) and 'God is not as boxed in as they think'; Sproul 'He can make a child of Abraham out of the stone that is your heart'; Spurgeon Gospel of the Kingdom 'He is the Great Divider' and 'He will find a people in the slums if his gospel is rejected by the respectable'; Henry 'If not fit for fruit, they are fit for fuel.'",
+    "Acts 4:1-22 next: Peter and John arrested by the priests, the captain of the temple, and the Sadducees; about five thousand believe (4:4); 'by what power or by what name?'; the stone the builders rejected (Psalm 118:22); 'there is no other name under heaven' (4:12, the name thread from Babel to Abram to Acts 3:6 and 3:16); 'they recognized that they had been with Jesus'; 'we cannot but speak'. Unused Acts 3: Chrysostom Homily 8 ('He did not say, I give you something much better than silver or gold') and Homily 9 ('that you were killing the Prince of Life, this, belike, you did not know'); Sproul's Aquinas and Innocent anecdote and 'What you ought to marvel at is that you're still alive'; Piper 1990 'He gave you life and you killed him' and his 'Times of Refreshing' sermon; Keller 'Christ Our Prophet' (devo); Calvin on 3:25 (devo) and on 3:6 ('an instrument and help to exercise love'); Henry 'Christ came to bless us, by turning us from our iniquities'.",
+    "Series-level: the name thread now runs Babel (11:4), Shem, 'I will make your name great' (12:2), calling on the name (4:26, 12:8, 13:4), Acts 2:21 and 2:38, Acts 3:6 and 3:16, and next Acts 4:12 and the new names in Genesis 17. Abraham's children and blessing: Genesis 12:3, Matthew 3:9, Acts 3:25, later Galatians 3. Egypt as refuge and danger (Genesis 12, Matthew 2). Shinar/Babylon (Genesis 11:2, 14:1). Melchizedek and Psalm 110 (Acts 2:34-35, Hebrews 7). The barren womb (Sarai 11:30, Chrysostom on Matthew 3:9; Isaiah 51:1-2). Source notes: desiringgod.org served pages to a browser user agent; Ligonier sermon transcripts were available for Sproul's Acts and Luke series but not his Matthew 3 sermon; Keller transcripts were found only at Monergism."
+   ],
+   "authors": [
+    "C. H. Spurgeon",
+    "Cyprian of Carthage",
+    "George Swinnock, quoted in C. H. Spurgeon",
+    "John Calvin",
+    "John Chrysostom",
+    "Matthew Henry",
+    "R. C. Sproul"
+   ],
+   "description": "Matthew 3:1-12, Acts 3, Psalms 5, Genesis 12-14\n\nOn New Year's Day, God calls Abram out of Ur and promises to make his name great, the answer to Babel. We follow Abram into Egypt and back, watch Lot choose the valley toward Sodom, and meet Melchizedek with his bread and wine, then hear John the Baptist say God can raise children for Abraham from stones, and Peter quote Genesis 12:3 at the temple gate.\nSources quoted:\n - C. H. Spurgeon, Sermon 2011, Abram's Call; or, Half-way and All the Way (1888) (https://www.spurgeon.org/sermons/abrams-call-or-half-way-and-all-the-way)\n - John Calvin, Commentary on Genesis, chapter 12 (https://biblehub.com/commentaries/calvin/genesis/12.htm)\n - Matthew Henry, Commentary on the Whole Bible, Genesis 13 (https://www.biblestudytools.com/commentaries/matthew-henry-complete/genesis/13.html)\n - Cyprian of Carthage, Epistle 62 (63), To Caecilius (https://www.newadvent.org/fathers/050662.htm)\n - C. H. Spurgeon, Sermon 589, Jesus Meeting His Warriors (1864) (https://www.ccel.org/ccel/spurgeon/sermons10.xliii.html)\n - George Swinnock, quoted in C. H. Spurgeon, The Treasury of David, Psalm 5 (https://archive.spurgeon.org/treasury/ps005.php)\n - John Chrysostom, Homilies on Matthew, Homily 11 (https://www.newadvent.org/fathers/200111.htm)\n - R. C. Sproul, Peter's Second Speech, sermon on Acts 3:11-18 (2003) (https://learn.ligonier.org/sermons/peters-second-speech)",
+   "tag": "ep-2027-01-01",
+   "release_id": 506410650,
+   "mp3_url": "https://github.com/AllumStrat/old-paths-podcast/releases/download/ep-2027-01-01/old-paths-2027-01-01.mp3",
+   "bytes": 5381712,
+   "duration": 896,
+   "transcript_path": "transcripts/ep-2027-01-01.txt",
+   "notes_path": "notes/ep-2027-01-01.md",
+   "guid": "32f71805-84a6-5f89-90fa-f0bcca140a11",
+   "audio_deleted": false,
+   "devo_title": "I Will Make Your Name Great: Genesis 12-14, Psalm 5, Matthew 3, Acts 3",
    "devo_delivered": true
   }
  ]
