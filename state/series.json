@@ -1,6 +1,6 @@
 {
  "created": "2026-10-18T13:42:03.969456-07:00",
- "next_plan_day": "1-6",
+ "next_plan_day": "1-7",
  "last_jump_applied": "11-24",
  "episodes": [
   {
@@ -842,7 +842,7 @@
    "transcript_path": "transcripts/ep-2026-11-02.txt",
    "notes_path": "notes/ep-2026-11-02.md",
    "guid": "8dda01f6-7e80-5fd3-8380-d68782f7591e",
-   "audio_deleted": false
+   "audio_deleted": true
   },
   {
    "number": 19,
@@ -2953,6 +2953,49 @@
    "guid": "32f71805-84a6-5f89-90fa-f0bcca140a11",
    "audio_deleted": false,
    "devo_title": "I Will Make Your Name Great: Genesis 12-14, Psalm 5, Matthew 3, Acts 3",
+   "devo_delivered": true
+  },
+  {
+   "number": 68,
+   "date": "2027-01-02",
+   "published": "Sat, 02 Jan 2027 04:41:46 -0700",
+   "plan_day": "1-6",
+   "readings": [
+    "Matthew 3:13-17",
+    "Acts 4:1-22",
+    "Psalms 6",
+    "Genesis 15-17"
+   ],
+   "title": "Between the Pieces: Genesis 15-17, Psalm 6, Matthew 3, Acts 4",
+   "summary": "Plan day 1-6 (Saturday), picking up episode 67's refusal of Sodom's goods ('after these things', 15:1 shield and reward, tied to the shield of Psalms 3 and 5) and the name thread. Genesis 15-17: he'emin (amen root) and chashab (credit to an account) in 15:6; the hard question of why Abram, who already believed in chapter 12, is declared righteous here, answered with Calvin quoted ('how he had been justified through his whole life') and Romans 4 as the first New Testament move; karat berit and the covenant between the pieces with the Sefire treaty and Jeremiah 34; second hard question, why only God passes between the pieces, answered with R. C. Sproul quoted (his 'life verse' Genesis 15:17, 'may I be torn asunder'), Poole paraphrased (God has no body, so he does it in a sign), Calvin's different reading (light out of darkness) noted, and Hebrews 6:13 as the second move. Genesis 16: Sarai and Hagar with Hammurabi's law on slave wives, 'Abram listened to the voice of Sarai' echoing Genesis 3:17, the first appearance of the angel of the Lord (Gill: the Son; Calvin cautious), El Roi. Genesis 17: thirteen silent years, El Shaddai, tamim, Abram to Abraham and Sarai to Sarah closing the Babel name thread, circumcision after justification with Justin Martyr quoted (Dialogue 23, 'for a sign, and not for righteousness'), the host's Presbyterian view via Westminster Confession 28.4 with Gill's Baptist reading acknowledged, Isaac 'he laughs'. Application: the covenant rests on God's oath sworn while Abram slept; do not build an Ishmael while you wait. Psalm 6: Sheminith, first penitential psalm without a confession, Calvin paraphrased on the father's rod versus the judge's wrath, verse 5 answered with Calvin and Henry (courtiers and soldiers) paraphrased, the sudden turn at verse 8 (Matthew 7:23), and John Donne quoted via Spurgeon's Treasury on 'troubled' turned back on the enemies. Matthew 3:13-17: John's protest, 'fulfill all righteousness' with Sproul's active-obedience reading (Luke 3 sermon) paraphrased, the dove tied to Genesis 1:2 and 8, Gregory of Nazianzus quoted (Oration 39, the heaven 'which Adam had shut'), the voice joining Psalm 2:7 and Isaiah 42:1, J. C. Ryle quoted ('Let us make man... Let us save man'). Acts 4:1-22: Sadducees and resurrection, Annas and Caiaphas with the 1990 Caiaphas ossuary, Chrysostom paraphrased on the servant girl, Psalm 118:22, 4:12 with John Piper quoted ('either makes converts or makes enemies'), agrammatoi and idiotai, 'we cannot but speak'. Close: righteousness counted (Genesis 15:6), righteousness fulfilled (Matthew 3:15), no other name (Acts 4:12); question: whose righteousness are you counting on?",
+   "threads": [
+    "Genesis 18-20 next: the three visitors at Mamre (18:1-15, Sarah laughs, 'Is anything too hard for the Lord?', the Isaac/laughter thread from 17:17-19), Abraham intercedes for Sodom (18:16-33, 'Shall not the Judge of all the earth do what is just?'), Lot in Sodom and the judgment (19, Lot's wife; pick up Lot pitching his tent toward Sodom from 13:12 and the king of Sodom from 14:21-24), Moab and Ammon (19:30-38), Abraham and Sarah at Gerar (20, the sister lie repeated from 12:10-20, with Abimelech; 'he is a prophet' 20:7). Keep the thread that chapter 16 showed the believer 'arranging' God's promise; chapter 20 shows the same failure again right before Isaac's birth.",
+    "Unused Genesis 15-17: Calvin 15:6 'faith borrows a righteousness elsewhere' and 'because he embraced God as his Father'; Calvin 16:13 'whoever is persuaded that he is looked upon by God, must of necessity walk as in his sight'; Calvin 17:1 'integrity here mentioned is opposed, to hypocrisy'; Calvin 17:9-11 'a sacrament is nothing else than a visible word' and 17:14 'a cruelty originating in superstition'; Calvin 15:17 light from smoke (paraphrased on air); Derek Thomas 'self-maledictory oath' via Jeremiah 34; Gill 15:10 'deserved to be cut asunder' and 16:7 'the Logos or Son of God'; Henry 15:11 on vain thoughts like fowls, 17:23 'Ishmael is blessed, and therefore circumcised'; Spurgeon 'Abram and the Ravenous Birds' (Ainsworth's 'puffed them away'), 'Omniscience' (16:13), 'Hagar at the Fountain' (angel as messenger of the covenant; Hagar and the Samaritan woman), 'The Life, Walk, and Triumph of Faith' (El Shaddai 'God All-sufficient'); Augustine City of God 16.24 (the birds and 400 years in round numbers) and 16.26 (eighth day and new names, 'the new covenant is shadowed forth in the old'); Irenaeus 4.16 (circumcision as a sign, not the completer of righteousness); Piper 1983 'God will be God to us'.",
+    "Psalm 7 next: 'a Shiggaion of David... concerning the words of Cush, a Benjaminite', refuge, 'if I have done this', God as righteous judge who 'tests the minds and hearts' (7:9), the pit-digger falling into his own pit (7:15). Unused Psalm 6: Augustine on the eighth as the Day of Judgment and 'Heal me... not for my merit's sake'; Calvin 6:8 'assumes a new character' and the threefold 'heard'; Spurgeon Treasury 'Vicimus' (Luther) and 'tears as liquid prayers' (devo); David Mathis (desiringgod) on confidence coming through lament itself; Calvin's written-after-deliverance view versus Mathis's no-gap view; Tabletalk's two conflicting readings on sin as the cause.",
+    "Matthew 4:1-11 next: the temptation, 'If you are the Son of God' attacking the voice of 3:17 (Spurgeon 909 'forearming'; Keller 1996 sermon on baptism and temptation together), forty days and Israel's forty years, Deuteronomy 6-8 quotations, second Adam in the wilderness. Unused Matthew 3:13-17: Chrysostom Homily 12 ('righteousness is the fulfilling of the commandments'); Cyril of Jerusalem Catechetical Lecture 3.11 ('being sinless, He was baptized, that He might give... grace'); Augustine Sermon 52 'The Father in the Voice, the Son in the Man, the Holy Spirit in the Dove' and Gill's 'Go to Jordan' saying; Calvin 'full obedience to the Father'; MacArthur 'I take My place with sinners'; Keller 'the king is the servant' (machine transcript); Genesis 22:2 'beloved son' in the Septuagint and Henry's 'his Isaac whom he loved' (devo), which ties to the Isaac promise of Genesis 17 and will pay off at Genesis 22.",
+    "Acts 4:23-37 next: the church's prayer quoting Psalm 2 ('Why did the Gentiles rage', 4:25-26, taught in episode 64; Herod and Pilate), 'grant to your servants to continue to speak your word with all boldness', the place shaken, all things in common, Barnabas 'son of encouragement'. Unused Acts 4:1-22: Chrysostom Homily 10 ('the greatness of the change' at 4:13; 'who were the frightened?'); Calvin 4:8 'another manner of man', 4:12 'scarce the hundredth part of salvation', 4:19 obey rulers 'upon this condition'; Sproul 'one way... only way' and 'Obeying God or Man?' ('ramrod defiance'); Spurgeon 209 'truth is the hammer'; Henry 'never been at any university' and 'null and void'; Gill 'mother tongue'; Keller 'the most inclusive exclusivity' (machine transcript); Westminster Confession 20.2 and 23.4 on conscience and magistrates.",
+    "Series-level: the name thread closes one loop (Babel 11:4, 'I will make your name great' 12:2, Abram to Abraham 17:5, Acts 4:12 'no other name'), and continues with Acts 4-5 ('in this name'). Righteousness counted (Genesis 15:6) and fulfilled (Matthew 3:15) will return with Romans 4 and Galatians 3. The beloved son and Isaac (Genesis 17:19, Matthew 3:17, Genesis 22). Shield (Psalms 3, 5; Genesis 15:1). The angel of the Lord (first at Genesis 16:7) recurs at Genesis 22 and Exodus 3. Source notes: Calvin's CCEL Genesis pages load by JavaScript, so his Genesis was read from Bible Hub's CCEL copy; Bible Hub has no Trapp on Genesis; desiringgod.org served pages to a browser user agent; Keller sermon text was only available as podscripts.co machine transcripts."
+   ],
+   "authors": [
+    "Gregory of Nazianzus",
+    "J. C. Ryle",
+    "John Calvin",
+    "John Donne, quoted in C. H. Spurgeon",
+    "John Piper",
+    "Justin Martyr",
+    "R. C. Sproul"
+   ],
+   "description": "Matthew 3:13-17, Acts 4:1-22, Psalms 6, Genesis 15-17\n\nGod makes a covenant with Abram by walking alone between the pieces, renames him Abraham, and gives the sign of circumcision. Psalm 6 cries 'How long?', Jesus is baptized to fulfill all righteousness, and Peter tells the council there is no other name. With Calvin, Sproul, Justin Martyr, Donne, Gregory of Nazianzus, Ryle, and Piper.\nSources quoted:\n - John Calvin, Commentary on Genesis, vol. 1, on 15:6 (https://biblehub.com/commentaries/calvin/genesis/15.htm)\n - R. C. Sproul, God's Unbroken Promise and Unfailing Word, Ultimately with R.C. Sproul (https://learn.ligonier.org/podcasts/ultimately-with-rc-sproul/gods-unbroken-promise-and-unfailing-word)\n - Justin Martyr, Dialogue with Trypho, chapter 23 (https://www.newadvent.org/fathers/01282.htm)\n - John Donne, quoted in C. H. Spurgeon, The Treasury of David, Psalm 6, notes on verse 10 (https://archive.spurgeon.org/treasury/ps006.php)\n - Gregory of Nazianzus, Oration 39, On the Holy Lights, section 16 (https://www.newadvent.org/fathers/310239.htm)\n - J. C. Ryle, Expository Thoughts on Matthew, on 3:13-17 (https://ccel.org/ccel/r/ryle/matthew/cache/matthew.txt)\n - John Piper, There Is Salvation in No One Else (sermon, 1991) (https://www.desiringgod.org/messages/there-is-salvation-in-no-one-else)",
+   "tag": "ep-2027-01-02",
+   "release_id": 507551789,
+   "mp3_url": "https://github.com/AllumStrat/old-paths-podcast/releases/download/ep-2027-01-02/old-paths-2027-01-02.mp3",
+   "bytes": 5393520,
+   "duration": 898,
+   "transcript_path": "transcripts/ep-2027-01-02.txt",
+   "notes_path": "notes/ep-2027-01-02.md",
+   "guid": "cbac18de-e7b8-5947-a37d-331c6168c351",
+   "audio_deleted": false,
+   "devo_title": "Between the Pieces: Genesis 15-17, Psalm 6, Matthew 3, Acts 4",
    "devo_delivered": true
   }
  ]
